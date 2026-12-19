@@ -118,6 +118,8 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 <tr>
 <td width="33%" valign="top">
 
+<p align="center"><img src="assets/projects/dividin.svg" width="64" height="64" alt="Dividin" /></p>
+
 ### Dividin
 **Personal finance + simulator**<br/>
 *Control financiero + simulador*
@@ -136,6 +138,8 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </td>
 <td width="33%" valign="top">
 
+<p align="center"><img src="assets/projects/gridlearn.svg" width="64" height="64" alt="GridLearn" /></p>
+
 ### GridLearn
 **English vocabulary bingo**<br/>
 *Bingo de vocabulario en inglés*
@@ -152,6 +156,8 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 </td>
 <td width="33%" valign="top">
+
+<p align="center"><img src="assets/projects/grupi.svg" width="64" height="64" alt="Grupi" /></p>
 
 ### Grupi
 **Group finances**<br/>
