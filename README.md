@@ -118,7 +118,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 <tr>
 <td width="33%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/wallet.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Dividin
+### Dividin
 **Personal finance + simulator**<br/>
 *Control financiero + simulador*
 
@@ -136,7 +136,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </td>
 <td width="33%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/grid-3x3.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> GridLearn
+### GridLearn
 **English vocabulary bingo**<br/>
 *Bingo de vocabulario en inglés*
 
@@ -153,7 +153,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </td>
 <td width="33%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/users.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Grupi
+### Grupi
 **Group finances**<br/>
 *Finanzas grupales*
 
