@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/npssdu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%7C+Desarrollador+Full+Stack;Data+Science+%26+AI+%7C+Ciencia+de+Datos+e+IA;Flutter+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+PostgreSQL;Bogot%C3%A1%2C+Colombia" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%7C+Desarrollador+Full+Stack;Data+Science+%26+AI+%7C+Ciencia+de+Datos+e+IA;AI+Agents+%C2%B7+RAG+%C2%B7+n8n;Flutter+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+PostgreSQL;Bogot%C3%A1%2C+Colombia" alt="Typing SVG" />
   </a>
 </p>
 
@@ -29,6 +29,7 @@ I'm a **Full Stack Developer** focused on **Data Science and Artificial Intellig
 - I build end-to-end products: **Flutter** apps, **Node.js / TypeScript** APIs and **PostgreSQL** databases.
 - Certified in **Data Science** (Oracle ONE + Alura Latam, 300+ h): Python, SQL, ETL and Machine Learning.
 - I work with ML, deep learning and multivariate statistics (PCA, MANOVA, factor analysis).
+- I build AI agents with RAG, embeddings and n8n automations (Oracle ONE AI Agents program).
 - Undergraduate researcher at **VIRTUS**, building the mobile app for an atrial fibrillation detection system based on PPG signals.
 
 </td>
@@ -41,6 +42,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 - Construyo productos de punta a punta: apps en **Flutter**, APIs en **Node.js / TypeScript** y bases de datos **PostgreSQL**.
 - Certificado en **Data Science** (Oracle ONE + Alura Latam, +300 h): Python, SQL, ETL y Machine Learning.
 - Trabajo con ML, deep learning y estadística multivariada (PCA, MANOVA, análisis factorial).
+- Construyo agentes de IA con RAG, embeddings y automatizaciones en n8n (programa de Agentes de IA de Oracle ONE).
 - Investigador de pregrado en **VIRTUS**, donde desarrollo la app móvil de un sistema de detección de fibrilación auricular con señales PPG.
 
 </td>
@@ -70,6 +72,11 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![ETL](https://img.shields.io/badge/ETL-555555?style=flat-square)
 ![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-DQN%20%7C%20PPO-6A1B9A?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-0F766E?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-115E59?style=flat-square)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 </details>
 
@@ -99,9 +106,11 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -193,9 +202,13 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ## <img src="https://api.iconify.design/lucide/award.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Certifications · Certificaciones
 
-- **Data Science Professional Certificate** · Oracle Next Education (ONE) & Alura Latam · 2025 · *300+ h: Python, NumPy, Pandas, ETL, Machine Learning*
-- **Mobile App Development · Desarrollo de Aplicaciones Móviles** · Universidad Nacional de Colombia · 2024
-- **English Language Program** · American School Way · *in progress · en curso* (upper-intermediate)
+| Certification · Certificación | Issuer · Emisor | Date · Fecha |
+|---|---|---|
+| **ONE · Inmersión Agentes de IA** · *Autonomous AI agents, RAG with Cohere embeddings, n8n workflows, MySQL integration, Telegram bot deployed on Railway* | Oracle Next Education & Alura Latam | May 2026 |
+| **Data Science Professional Certificate** (ONE Tech Foundation G8) · *307 h: Python, NumPy, Pandas, ETL, Machine Learning* | Oracle Next Education & Alura Latam | Aug 2025 |
+| **Científico de Datos en formación** · *Python, data modeling and normalization with MySQL* | Oracle | Apr 2025 |
+| **Diplomado en Desarrollo de Aplicaciones Móviles** · *Mobile architecture, UI design, Java* | Universidad Nacional de Colombia | Nov 2024 |
+| **English Language Program** · *upper-intermediate · intermedio-avanzado* | American School Way | In progress · En curso |
 
 ---
 
