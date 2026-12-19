@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/npssdu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%7C+Desarrollador+Full+Stack;Data+Science+%26+AI+%7C+Ciencia+de+Datos+e+IA;Flutter+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+PostgreSQL;Bogot%C3%A1%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%7C+Desarrollador+Full+Stack;Data+Science+%26+AI+%7C+Ciencia+de+Datos+e+IA;Flutter+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+PostgreSQL;Bogot%C3%A1%2C+Colombia" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,32 +16,32 @@
 
 ---
 
-## 👋 About me · Sobre mí
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> About me · Sobre mí
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🇬🇧 English**
+**English**
 
 I'm a **Full Stack Developer** focused on **Data Science and Artificial Intelligence**, in my final semester of Systems Engineering at *Universidad Distrital Francisco José de Caldas* (Bogotá).
 
-- 📱 I build end-to-end products: **Flutter** apps, **Node.js / TypeScript** APIs and **PostgreSQL** databases.
-- 📊 Certified in **Data Science** (Oracle ONE + Alura Latam, 300+ h): Python, SQL, ETL and Machine Learning.
-- 🧠 I work with ML, deep learning and multivariate statistics (PCA, MANOVA, factor analysis).
-- 🔬 Undergraduate researcher at **VIRTUS**, building the mobile app for an atrial fibrillation detection system based on PPG signals.
+- I build end-to-end products: **Flutter** apps, **Node.js / TypeScript** APIs and **PostgreSQL** databases.
+- Certified in **Data Science** (Oracle ONE + Alura Latam, 300+ h): Python, SQL, ETL and Machine Learning.
+- I work with ML, deep learning and multivariate statistics (PCA, MANOVA, factor analysis).
+- Undergraduate researcher at **VIRTUS**, building the mobile app for an atrial fibrillation detection system based on PPG signals.
 
 </td>
 <td width="50%" valign="top">
 
-**🇨🇴 Español**
+**Español**
 
 Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligencia Artificial**, en último semestre de Ingeniería de Sistemas en la *Universidad Distrital Francisco José de Caldas* (Bogotá).
 
-- 📱 Construyo productos de punta a punta: apps en **Flutter**, APIs en **Node.js / TypeScript** y bases de datos **PostgreSQL**.
-- 📊 Certificado en **Data Science** (Oracle ONE + Alura Latam, +300 h): Python, SQL, ETL y Machine Learning.
-- 🧠 Trabajo con ML, deep learning y estadística multivariada (PCA, MANOVA, análisis factorial).
-- 🔬 Investigador de pregrado en **VIRTUS**, donde desarrollo la app móvil de un sistema de detección de fibrilación auricular con señales PPG.
+- Construyo productos de punta a punta: apps en **Flutter**, APIs en **Node.js / TypeScript** y bases de datos **PostgreSQL**.
+- Certificado en **Data Science** (Oracle ONE + Alura Latam, +300 h): Python, SQL, ETL y Machine Learning.
+- Trabajo con ML, deep learning y estadística multivariada (PCA, MANOVA, análisis factorial).
+- Investigador de pregrado en **VIRTUS**, donde desarrollo la app móvil de un sistema de detección de fibrilación auricular con señales PPG.
 
 </td>
 </tr>
@@ -49,14 +49,14 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ---
 
-## 🛠️ Tech stack · Tecnologías
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Tech stack · Tecnologías
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,dart,ts,js,java,r,flutter,nodejs,express,react,angular,postgres,supabase,firebase,docker,git,github,vercel,figma,vscode&perline=10" alt="Tech stack" />
 </p>
 
 <details open>
-<summary><b>📊 Data Science & AI · Ciencia de Datos e IA</b></summary>
+<summary><b>Data Science & AI · Ciencia de Datos e IA</b></summary>
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -74,7 +74,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </details>
 
 <details open>
-<summary><b>💻 Full Stack · Desarrollo</b></summary>
+<summary><b>Full Stack · Desarrollo</b></summary>
 <br/>
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -94,7 +94,7 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </details>
 
 <details open>
-<summary><b>☁️ Data, Cloud & Tools · Datos, Nube y Herramientas</b></summary>
+<summary><b>Data, Cloud & Tools · Datos, Nube y Herramientas</b></summary>
 <br/>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -112,37 +112,37 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ---
 
-## 🚀 Featured projects · Proyectos destacados
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Featured projects · Proyectos destacados
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 💰 Dividin
+### <img src="https://api.iconify.design/lucide/wallet.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Dividin
 **Personal finance + simulator**<br/>
 *Control financiero + simulador*
 
-🇬🇧 Multi-platform finance app based on the **50/30/20** method (COP): accounts, credit cards with installments, debts, shared expenses, savings goals, dashboards and a credit simulator with PDF export.
+**EN** · Multi-platform finance app based on the **50/30/20** method (COP): accounts, credit cards with installments, debts, shared expenses, savings goals, dashboards and a credit simulator with PDF export.
 
-🇨🇴 App multiplataforma de finanzas con el método **50/30/20**: cuentas, tarjetas con cuotas, deudas, gastos compartidos, metas de ahorro, dashboards y simulador de crédito con exportación a PDF.
+**ES** · App multiplataforma de finanzas con el método **50/30/20**: cuentas, tarjetas con cuotas, deudas, gastos compartidos, metas de ahorro, dashboards y simulador de crédito con exportación a PDF.
 
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-🔒 *Private repo · Repositorio privado*
+*Private repo · Repositorio privado*
 
 </td>
 <td width="33%" valign="top">
 
-### 🎯 GridLearn
+### <img src="https://api.iconify.design/lucide/grid-3x3.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> GridLearn
 **English vocabulary bingo**<br/>
 *Bingo de vocabulario en inglés*
 
-🇬🇧 Learn English with bingo grids, **10 learning plans (6,485 words, Oxford A1–C1, NGSL, TOEIC…)** with IPA phonetics and **5 evaluation games**. Supabase Auth + PostgreSQL with RLS, 90+ automated tests.
+**EN** · Learn English with bingo grids, **10 learning plans (6,485 words, Oxford A1–C1, NGSL, TOEIC…)** with IPA phonetics and **5 evaluation games**. Supabase Auth + PostgreSQL with RLS, 90+ automated tests.
 
-🇨🇴 Aprende inglés con grillas de bingo, **10 planes (6.485 palabras, Oxford A1–C1, NGSL, TOEIC…)** con fonética AFI y **5 juegos de evaluación**. Supabase Auth + PostgreSQL con RLS, más de 90 pruebas automatizadas.
+**ES** · Aprende inglés con grillas de bingo, **10 planes (6.485 palabras, Oxford A1–C1, NGSL, TOEIC…)** con fonética AFI y **5 juegos de evaluación**. Supabase Auth + PostgreSQL con RLS, más de 90 pruebas automatizadas.
 
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
@@ -153,13 +153,13 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </td>
 <td width="33%" valign="top">
 
-### 👥 Grupi
+### <img src="https://api.iconify.design/lucide/users.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Grupi
 **Group finances**<br/>
 *Finanzas grupales*
 
-🇬🇧 Shared finances for roommates, trips or families: expenses, installments with interest, balances, **simplified settlement (minimum transfers)**, rotating chores and shared shopping lists.
+**EN** · Shared finances for roommates, trips or families: expenses, installments with interest, balances, **simplified settlement (minimum transfers)**, rotating chores and shared shopping lists.
 
-🇨🇴 Finanzas para apartamentos compartidos, viajes o familias: gastos, cuotas con interés, saldos, **liquidación simplificada (mínimo de transferencias)**, tareas rotativas y lista de compras.
+**ES** · Finanzas para apartamentos compartidos, viajes o familias: gastos, cuotas con interés, saldos, **liquidación simplificada (mínimo de transferencias)**, tareas rotativas y lista de compras.
 
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -172,9 +172,9 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 </tr>
 </table>
 
-### 🧪 More work · Más proyectos
+### More work · Más proyectos
 
-| Project · Proyecto | 🇬🇧 / 🇨🇴 | Stack |
+| Project · Proyecto | Description · Descripción | Stack |
 |---|---|---|
 | [**Customer Churn Prediction**](https://github.com/NicolasKappuru/customer-churn-prediction) | Multi-agent retention game (DQN/PPO) with an XGBoost judge, LSTM, VAE and WGAN-GP · Juego multiagente de retención de clientes | Python · PyTorch · XGBoost · RL |
 | [**Breast Cancer Prediction**](https://github.com/npssdu/MD-proyecto-final) | Full data-mining cycle, from EDA to model deployment · Ciclo completo de minería de datos | Python · scikit-learn · Jupyter |
@@ -185,15 +185,15 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ---
 
-## 🎓 Certifications · Certificaciones
+## <img src="https://api.iconify.design/lucide/award.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Certifications · Certificaciones
 
-- 📜 **Data Science Professional Certificate** · Oracle Next Education (ONE) & Alura Latam · 2025 · *300+ h: Python, NumPy, Pandas, ETL, Machine Learning*
-- 📱 **Mobile App Development · Desarrollo de Aplicaciones Móviles** · Universidad Nacional de Colombia · 2024
-- 🗣️ **English Language Program** · American School Way · *in progress · en curso* (upper-intermediate)
+- **Data Science Professional Certificate** · Oracle Next Education (ONE) & Alura Latam · 2025 · *300+ h: Python, NumPy, Pandas, ETL, Machine Learning*
+- **Mobile App Development · Desarrollo de Aplicaciones Móviles** · Universidad Nacional de Colombia · 2024
+- **English Language Program** · American School Way · *in progress · en curso* (upper-intermediate)
 
 ---
 
-## 📈 GitHub stats · Estadísticas
+## <img src="https://api.iconify.design/lucide/chart-line.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> GitHub stats · Estadísticas
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=npssdu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
@@ -205,11 +205,11 @@ Soy **Desarrollador Full Stack** con enfoque en **Ciencia de Datos e Inteligenci
 
 ---
 
-## 📫 Contact · Contacto
+## <img src="https://api.iconify.design/lucide/mail.svg?color=%2336BCF7&height=22" height="22" align="top" alt="" /> Contact · Contacto
 
 <p align="center">
-  <b>🇬🇧 Open to internships and junior roles in Data Science, AI and Full Stack development.</b><br/>
-  <b>🇨🇴 Abierto a prácticas y roles junior en Ciencia de Datos, IA y desarrollo Full Stack.</b>
+  <b>Open to internships and junior roles in Data Science, AI and Full Stack development.</b><br/>
+  <b>Abierto a prácticas y roles junior en Ciencia de Datos, IA y desarrollo Full Stack.</b>
 </p>
 
 <p align="center">
